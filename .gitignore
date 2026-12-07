@@ -1,0 +1,13 @@
+# Сборка
+build/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+
+# Локальные настройки
+acr_config.json
+
+# Логи
+*.log
